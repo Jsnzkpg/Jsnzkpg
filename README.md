@@ -16,7 +16,7 @@
 | ✈️ | Telegram群聊 | [进群](https://telegram.me/+j664EmVv8m0wZGVk) |
 | 🪜 | 永久节点订阅 | [复制](https://stymei.445569.xyz) |
 | 📺 | 永久IPTV订阅 | [复制](https://iptv.445569.xyz/live.m3u) |
-| 🎥 | 永久TVbox订阅 | [复制](https://gh-proxy.org/https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/Jsnzkpg/Jsnzkpg) |
+| 🎥 | 永久TVbox订阅 | [复制](https://445569.pages.dev/https://raw.githubusercontent.com/Jsnzkpg/Jsnzkpg/Jsnzkpg/Jsnzkpg) |
 
 ---
 
