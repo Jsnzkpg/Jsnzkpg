@@ -11,7 +11,8 @@
 | 图标 | 名称 | 地址 |
 |:---:|:---:|:---:|
 | 🔥 | 2元1000G机场 | [AD](https://kelayunjc.pages.dev) |
-| 👖 | 所有资源汇总 | [收藏](https://jsnzkpg.com) |
+| 👖 | 永久官网地址 | [收藏](https://jsnzkpg.com) |
+| 📦 | 软件下载中心 | [收藏](https://526900.xyz) |
 | ✈️ | Telegram频道 | [关注](https://t.me/stymei) |
 | ✈️ | Telegram群聊 | [进群](https://telegram.me/+j664EmVv8m0wZGVk) |
 | 🪜 | 永久节点订阅 | [复制](https://stymei.445569.xyz) |
